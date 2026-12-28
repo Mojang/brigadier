@@ -16,7 +16,7 @@ jobs:
 - job: 'Build'
   displayName: 'Build for testing'
 
-  pool: 'MC-Build-1ES-Azure-Pipeline-Linux'
+  pool: 'MC-Build-1ES-Minecraft-Linux'
   container: adoptopenjdk/openjdk8:latest
 
   workspace:
